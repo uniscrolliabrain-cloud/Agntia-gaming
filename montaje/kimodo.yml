@@ -1,0 +1,17 @@
+# Ajustes de Kimodo para un servidor sin gráfica, con 6 procesadores y 12 GB.
+services:
+  kimodo:
+    restart: "no"
+    mem_limit: 8g
+    memswap_limit: 8g
+    cpus: 4
+    cpu_shares: 256
+    ports: !override
+      - "127.0.0.1:8094:8094"
+    environment:
+      KIMODO_MODELS: "soma-rp-v1.1"        # el único con uso comercial que usamos
+      KIMODO_BACKEND: "cpu"
+      KIMODO_TEXT_QUANTIZATION: "q4_k_m"
+      KIMODO_TEXT_LAYER_CHUNK: "8"
+      KIMODO_TEXT_RESIDENT_LIMIT_MIB: "4096"
+      KIMODO_THREADS: "4"

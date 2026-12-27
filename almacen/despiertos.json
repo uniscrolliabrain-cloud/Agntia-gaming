@@ -1,0 +1,22 @@
+{
+  "puestos": [
+    "animador",
+    "archivero",
+    "modelador",
+    "productor",
+    "programador-juego",
+    "revisor"
+  ],
+  "skills": [
+    "alta-de-pieza",
+    "buscar-antes",
+    "comprobar-licencia",
+    "foto-de-modelo",
+    "meter-en-la-app",
+    "muneco-base",
+    "objeto-sencillo",
+    "optimizar",
+    "pasar-movimiento",
+    "revisar-pieza"
+  ]
+}

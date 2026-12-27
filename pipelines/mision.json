@@ -1,0 +1,48 @@
+{
+  "id": "mision",
+  "nombre": "Misión",
+  "que": "Una aventura, escape o tesoro.",
+  "entrega": "misión lista para meter",
+  "pasos": [
+    {
+      "puesto": "productor",
+      "skill": "buscar-antes",
+      "hace": "Busca qué hay ya y completa la ficha.",
+      "entrega": "ficha completa, con lo que se reutiliza",
+      "vale": true
+    },
+    {
+      "puesto": "disenador-misiones",
+      "skill": "mision",
+      "hace": "La escribe con sitios que existen.",
+      "entrega": "misión por pasos",
+      "vale": true
+    },
+    {
+      "puesto": "dialoguista",
+      "skill": "voz-de-personaje",
+      "hace": "Diálogos y voces.",
+      "entrega": "líneas y audios"
+    },
+    {
+      "puesto": "constructor",
+      "skill": "mision",
+      "hace": "La monta en un mundo de prueba.",
+      "entrega": "mundo guardado"
+    },
+    {
+      "puesto": "probador-peques",
+      "skill": "probar-en-movil",
+      "hace": "La juega sin ayuda.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    },
+    {
+      "puesto": "archivero",
+      "skill": "alta-de-pieza",
+      "hace": "Da de alta lo aprobado y apunta lo aprendido.",
+      "entrega": "ficha en la biblioteca y línea en APRENDIDO"
+    }
+  ]
+}

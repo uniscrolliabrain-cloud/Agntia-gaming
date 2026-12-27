@@ -1,0 +1,54 @@
+{
+  "id": "lugar",
+  "nombre": "Lugar",
+  "que": "Un sitio nuevo del mundo.",
+  "entrega": "lugar jugable",
+  "pasos": [
+    {
+      "puesto": "productor",
+      "skill": "buscar-antes",
+      "hace": "Busca qué hay ya y completa la ficha.",
+      "entrega": "ficha completa, con lo que se reutiliza",
+      "vale": true
+    },
+    {
+      "puesto": "guionista-mundo",
+      "skill": "lugar",
+      "hace": "Qué es, quién vive y qué pasa allí.",
+      "entrega": "ficha del lugar y plano",
+      "vale": true
+    },
+    {
+      "puesto": "modelador-lugares",
+      "skill": "lugar",
+      "hace": "Los módulos que falten.",
+      "entrega": "módulos y fotos"
+    },
+    {
+      "puesto": "constructor",
+      "skill": "lugar",
+      "hace": "Lo monta en un mundo de prueba.",
+      "entrega": "mundo guardado y capturas"
+    },
+    {
+      "puesto": "sonidista",
+      "skill": "ambiente",
+      "hace": "Cómo suena de día, de noche y con lluvia.",
+      "entrega": "ambiente"
+    },
+    {
+      "puesto": "probador-movil",
+      "skill": "probar-en-movil",
+      "hace": "Lo recorre entero.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    },
+    {
+      "puesto": "archivero",
+      "skill": "alta-de-pieza",
+      "hace": "Da de alta lo aprobado y apunta lo aprendido.",
+      "entrega": "ficha en la biblioteca y línea en APRENDIDO"
+    }
+  ]
+}

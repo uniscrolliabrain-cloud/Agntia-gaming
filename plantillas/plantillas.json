@@ -1,0 +1,7 @@
+[
+  {"id": "blender/muneco", "que": "Muñeco entero desde una ficha", "hace": ["personaje", "muñeco", "pelo", "barba", "ropa", "rizado", "melena", "coleta", "gafas", "gorra", "corbata", "mochila", "boca", "gestos"]},
+  {"id": "blender/vehiculo", "que": "Vehículo con ruedas sueltas y puntos de agarre", "hace": ["skate", "monopatín", "patinete", "scooter", "bici", "bicicleta", "moto", "quad"]},
+  {"id": "blender/objeto", "que": "Objeto de casa con partes que se mueven", "hace": ["lavadora", "tendedero", "tender", "ropa", "cocina", "horno", "olla", "cesto", "fregona", "fregar"]},
+  {"id": "blender/montar", "que": "Sube un muñeco a un vehículo", "hace": ["montar", "conducir", "pedalear", "skate", "bici", "moto", "quad", "patinete"]},
+  {"id": "blender/pasar-movimiento", "que": "Pasa un movimiento a nuestro muñeco", "hace": ["movimiento", "nadar", "andar", "bailar", "bucle", "animación"]}
+]

@@ -1,0 +1,73 @@
+{
+  "id": "corto",
+  "nombre": "Corto o escena de cine",
+  "que": "De la idea al vídeo.",
+  "entrega": "vídeo horizontal y vertical",
+  "pasos": [
+    {
+      "puesto": "guionista-cine",
+      "skill": "guion-corto",
+      "hace": "Escribe el guion con lo que hay.",
+      "entrega": "guion",
+      "vale": true
+    },
+    {
+      "puesto": "realizador",
+      "skill": "plan-de-planos",
+      "hace": "Planos, lentes y cámaras.",
+      "entrega": "plan de planos",
+      "vale": true
+    },
+    {
+      "puesto": "director-voces",
+      "skill": "voz-de-personaje",
+      "hace": "Voces y bocas.",
+      "entrega": "audios"
+    },
+    {
+      "puesto": "constructor",
+      "skill": "lugar",
+      "hace": "Prepara el decorado.",
+      "entrega": "mundo guardado"
+    },
+    {
+      "puesto": "realizador",
+      "skill": "rodar",
+      "hace": "Rueda y elige.",
+      "entrega": "tomas buenas"
+    },
+    {
+      "puesto": "montador",
+      "skill": "montar-video",
+      "hace": "Monta.",
+      "entrega": "primer montaje",
+      "vale": true
+    },
+    {
+      "puesto": "mezclador",
+      "skill": "mezcla",
+      "hace": "Sonido final.",
+      "entrega": "mezcla"
+    },
+    {
+      "puesto": "acabado",
+      "skill": "render-de-cine",
+      "hace": "Color, títulos y versión final.",
+      "entrega": "vídeo final"
+    },
+    {
+      "puesto": "revisor",
+      "skill": "revisar-pieza",
+      "hace": "Lo ve entero dos veces.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    },
+    {
+      "puesto": "archivero",
+      "skill": "alta-de-pieza",
+      "hace": "Da de alta lo aprobado y apunta lo aprendido.",
+      "entrega": "ficha en la biblioteca y línea en APRENDIDO"
+    }
+  ]
+}

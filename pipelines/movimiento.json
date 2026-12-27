@@ -1,0 +1,41 @@
+{
+  "id": "movimiento",
+  "nombre": "Movimiento",
+  "que": "Una acción nueva para los muñecos.",
+  "entrega": "GLB de movimiento y vídeo",
+  "pasos": [
+    {
+      "puesto": "productor",
+      "skill": "buscar-antes",
+      "hace": "Busca qué hay ya y completa la ficha.",
+      "entrega": "ficha completa, con lo que se reutiliza",
+      "vale": true
+    },
+    {
+      "puesto": "animador",
+      "skill": "pasar-movimiento",
+      "hace": "Lo consigue y lo pasa a nuestro cuerpo.",
+      "entrega": "movimiento y vídeo corto"
+    },
+    {
+      "puesto": "animador",
+      "skill": "bucle",
+      "hace": "Bucle, velocidad y cortes.",
+      "entrega": "movimiento final"
+    },
+    {
+      "puesto": "revisor",
+      "skill": "revisar-pieza",
+      "hace": "Pies, brazos y salto del bucle.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    },
+    {
+      "puesto": "archivero",
+      "skill": "alta-de-pieza",
+      "hace": "Da de alta lo aprobado y apunta lo aprendido.",
+      "entrega": "ficha en la biblioteca y línea en APRENDIDO"
+    }
+  ]
+}

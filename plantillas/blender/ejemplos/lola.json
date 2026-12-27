@@ -1,0 +1,10 @@
+{
+  "nombre": "lola",
+  "alto": 1.3,
+  "cabeza": 1.12,
+  "pelo": "monos",
+  "arriba": "camiseta",
+  "abajo": "corto",
+  "extras": ["mochila"],
+  "colores": {"piel": "#8D5A3C", "pelo": "#1F1A1A", "ropa1": "#F2C14E", "acento": "#D1495B", "pantalon": "#3D5A80", "zapato": "#D1495B"}
+}

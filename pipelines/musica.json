@@ -1,0 +1,41 @@
+{
+  "id": "musica",
+  "nombre": "Música",
+  "que": "Una pista para un lugar o escena.",
+  "entrega": "pista con ficha",
+  "pasos": [
+    {
+      "puesto": "compositor",
+      "skill": "musica",
+      "hace": "Propone emoción, instrumentos y duración.",
+      "entrega": "propuesta",
+      "vale": true
+    },
+    {
+      "puesto": "compositor",
+      "skill": "musica",
+      "hace": "La hace.",
+      "entrega": "pista"
+    },
+    {
+      "puesto": "mezclador",
+      "skill": "mezcla",
+      "hace": "Volumen y bucle.",
+      "entrega": "pista final"
+    },
+    {
+      "puesto": "revisor",
+      "skill": "revisar-pieza",
+      "hace": "Escucha en móvil y con cascos.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    },
+    {
+      "puesto": "archivero",
+      "skill": "alta-de-pieza",
+      "hace": "Da de alta lo aprobado y apunta lo aprendido.",
+      "entrega": "ficha en la biblioteca y línea en APRENDIDO"
+    }
+  ]
+}

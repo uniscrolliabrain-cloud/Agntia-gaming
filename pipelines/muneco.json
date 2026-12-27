@@ -1,0 +1,67 @@
+{
+  "id": "muneco",
+  "nombre": "Muñeco",
+  "que": "Un personaje nuevo, de las fotos al juego.",
+  "entrega": "GLB, versión lejana, fotos y ficha",
+  "pasos": [
+    {
+      "puesto": "productor",
+      "skill": "buscar-antes",
+      "hace": "Busca qué hay ya y completa la ficha.",
+      "entrega": "ficha completa, con lo que se reutiliza",
+      "vale": true
+    },
+    {
+      "puesto": "modelador",
+      "skill": "muneco-base",
+      "hace": "Cuerpo y cabeza sobre el cuerpo base.",
+      "entrega": "GLB sin ropa y fotos"
+    },
+    {
+      "puesto": "modelador-pelo-ropa",
+      "skill": "pelo-y-barba",
+      "hace": "Pelo, barba, ropa y complementos.",
+      "entrega": "piezas sueltas y fotos"
+    },
+    {
+      "puesto": "esqueletos",
+      "skill": "esqueleto",
+      "hace": "Huesos, pesos, 15 bocas y gestos.",
+      "entrega": "muñeco que dobla y fotos en seis posturas"
+    },
+    {
+      "puesto": "modelador",
+      "skill": "optimizar",
+      "hace": "Aligera y saca la versión lejana.",
+      "entrega": "dos GLB y medidas"
+    },
+    {
+      "puesto": "revisor",
+      "skill": "revisar-pieza",
+      "hace": "Compara con la referencia y mide.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    },
+    {
+      "puesto": "archivero",
+      "skill": "alta-de-pieza",
+      "hace": "Da de alta lo aprobado y apunta lo aprendido.",
+      "entrega": "ficha en la biblioteca y línea en APRENDIDO"
+    },
+    {
+      "puesto": "programador-juego",
+      "skill": "meter-en-la-app",
+      "hace": "Lo mete en el juego.",
+      "entrega": "rama, pruebas y capturas"
+    },
+    {
+      "puesto": "revisor",
+      "skill": "revisar-pieza",
+      "hace": "Prueba el cambio en la app.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    }
+  ]
+}

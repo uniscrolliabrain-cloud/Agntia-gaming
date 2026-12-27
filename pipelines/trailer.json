@@ -1,0 +1,35 @@
+{
+  "id": "trailer",
+  "nombre": "Tráiler",
+  "que": "Un vídeo corto para enseñar el juego.",
+  "entrega": "vídeo de 15 a 30 segundos",
+  "pasos": [
+    {
+      "puesto": "publicador",
+      "skill": "trailer",
+      "hace": "Idea y lista de planos.",
+      "entrega": "propuesta",
+      "vale": true
+    },
+    {
+      "puesto": "realizador",
+      "skill": "rodar",
+      "hace": "Rueda en el juego.",
+      "entrega": "tomas"
+    },
+    {
+      "puesto": "montador",
+      "skill": "montar-video",
+      "hace": "Monta con música.",
+      "entrega": "vídeo"
+    },
+    {
+      "puesto": "revisor",
+      "skill": "revisar-pieza",
+      "hace": "Comprueba que todo lo que sale existe.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    }
+  ]
+}

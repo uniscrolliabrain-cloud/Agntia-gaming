@@ -1,0 +1,72 @@
+{
+  "direccion": [
+    "creative-director",
+    "producer",
+    "technical-director"
+  ],
+  "diseno": [
+    "game-designer",
+    "systems-designer",
+    "economy-designer",
+    "level-designer",
+    "ux-designer",
+    "prototyper",
+    "accessibility-specialist"
+  ],
+  "guion": [
+    "narrative-director",
+    "writer",
+    "world-builder"
+  ],
+  "arte-3d": [
+    "art-director",
+    "technical-artist"
+  ],
+  "movimiento": [],
+  "sonido": [
+    "audio-director",
+    "sound-designer"
+  ],
+  "programacion": [
+    "lead-programmer",
+    "gameplay-programmer",
+    "engine-programmer",
+    "ai-programmer",
+    "network-programmer",
+    "ui-programmer",
+    "tools-programmer",
+    "devops-engineer",
+    "security-engineer",
+    "godot-specialist",
+    "godot-csharp-specialist",
+    "godot-gdextension-specialist",
+    "godot-gdscript-specialist",
+    "godot-shader-specialist",
+    "unity-specialist",
+    "unity-addressables-specialist",
+    "unity-dots-specialist",
+    "unity-shader-specialist",
+    "unity-ui-specialist",
+    "unreal-specialist",
+    "ue-blueprint-specialist",
+    "ue-gas-specialist",
+    "ue-replication-specialist",
+    "ue-umg-specialist"
+  ],
+  "construccion": [],
+  "cine": [],
+  "calidad": [
+    "qa-lead",
+    "qa-tester",
+    "performance-analyst"
+  ],
+  "archivo": [
+    "analytics-engineer"
+  ],
+  "publicacion": [
+    "release-manager",
+    "community-manager",
+    "live-ops-designer",
+    "localization-lead"
+  ]
+}

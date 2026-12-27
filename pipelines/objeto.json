@@ -1,0 +1,41 @@
+{
+  "id": "objeto",
+  "nombre": "Objeto",
+  "que": "Un mueble, herramienta o decorado.",
+  "entrega": "GLB, fotos y ficha",
+  "pasos": [
+    {
+      "puesto": "productor",
+      "skill": "buscar-antes",
+      "hace": "Busca qué hay ya y completa la ficha.",
+      "entrega": "ficha completa, con lo que se reutiliza",
+      "vale": true
+    },
+    {
+      "puesto": "modelador",
+      "skill": "objeto-sencillo",
+      "hace": "Lo modela.",
+      "entrega": "GLB y fotos"
+    },
+    {
+      "puesto": "modelador",
+      "skill": "optimizar",
+      "hace": "Lo aligera.",
+      "entrega": "GLB ligero"
+    },
+    {
+      "puesto": "revisor",
+      "skill": "revisar-pieza",
+      "hace": "Mide y mira.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    },
+    {
+      "puesto": "archivero",
+      "skill": "alta-de-pieza",
+      "hace": "Da de alta lo aprobado y apunta lo aprendido.",
+      "entrega": "ficha en la biblioteca y línea en APRENDIDO"
+    }
+  ]
+}

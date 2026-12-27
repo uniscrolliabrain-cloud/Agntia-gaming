@@ -1,0 +1,29 @@
+{
+  "id": "herramienta",
+  "nombre": "Herramienta nueva",
+  "que": "Añadir un programa o fuente al estudio.",
+  "entrega": "herramienta instalada y con ficha",
+  "pasos": [
+    {
+      "puesto": "archivero",
+      "skill": "comprobar-licencia",
+      "hace": "Licencia, tamaño y si cabe en el servidor.",
+      "entrega": "ficha",
+      "vale": true
+    },
+    {
+      "puesto": "programador-juego",
+      "skill": "nuevo-puesto",
+      "hace": "Instalador y skill.",
+      "entrega": "instalador probado"
+    },
+    {
+      "puesto": "revisor",
+      "skill": "revisar-pieza",
+      "hace": "Lo instala desde cero.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    }
+  ]
+}

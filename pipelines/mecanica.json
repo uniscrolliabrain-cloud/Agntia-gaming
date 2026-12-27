@@ -1,0 +1,36 @@
+{
+  "id": "mecanica",
+  "nombre": "Mecánica de juego",
+  "que": "Algo nuevo que se puede hacer.",
+  "entrega": "mecánica en la app",
+  "pasos": [
+    {
+      "puesto": "disenador-juego",
+      "skill": "buscar-antes",
+      "hace": "Reglas en una página, mirando lo que ya hace el juego.",
+      "entrega": "ficha de juego",
+      "vale": true
+    },
+    {
+      "puesto": "disenador-mandos",
+      "skill": "probar-en-movil",
+      "hace": "Botones y pantalla.",
+      "entrega": "esquema",
+      "vale": true
+    },
+    {
+      "puesto": "programador-juego",
+      "skill": "meter-en-la-app",
+      "hace": "Lo mete en el juego.",
+      "entrega": "rama, pruebas y capturas"
+    },
+    {
+      "puesto": "revisor",
+      "skill": "revisar-pieza",
+      "hace": "Prueba el cambio en la app.",
+      "entrega": "informe",
+      "revision": true,
+      "vale": true
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+ "nota": "Hueso nuestro → kaykit, cmu y kimodo (SOMA). Los nuestros llevan los nombres de Quaternius. En CMU «LeftLeg» es la pierna; en Kimodo es el muslo.",
+ "probado": {
+  "kaykit": true,
+  "cmu": true,
+  "kimodo": false,
+  "quaternius": false
+ },
+ "huesos": {
+  "pelvis": {
+   "kaykit": "hips",
+   "cmu": "Hips",
+   "kimodo": "Hips"
+  },
+  "spine_01": {
+   "kaykit": "spine",
+   "cmu": "LowerBack",
+   "kimodo": "Spine1"
+  },
+  "spine_03": {
+   "kaykit": "chest",
+   "cmu": "Spine1",
+   "kimodo": "Chest"
+  },
+  "neck_01": {
+   "kaykit": null,
+   "cmu": "Neck",
+   "kimodo": "Neck1"
+  },
+  "Head": {
+   "kaykit": "head",
+   "cmu": "Head",
+   "kimodo": "Head"
+  },
+  "clavicle_l": {
+   "kaykit": null,
+   "cmu": "LeftShoulder",
+   "kimodo": "LeftShoulder"
+  },
+  "upperarm_l": {
+   "kaykit": "upperarm.l",
+   "cmu": "LeftArm",
+   "kimodo": "LeftArm"
+  },
+  "lowerarm_l": {
+   "kaykit": "lowerarm.l",
+   "cmu": "LeftForeArm",
+   "kimodo": "LeftForeArm"
+  },
+  "hand_l": {
+   "kaykit": "wrist.l",
+   "cmu": "LeftHand",
+   "kimodo": "LeftHand"
+  },
+  "thigh_l": {
+   "kaykit": "upperleg.l",
+   "cmu": "LeftUpLeg",
+   "kimodo": "LeftLeg"
+  },
+  "calf_l": {
+   "kaykit": "lowerleg.l",
+   "cmu": "LeftLeg",
+   "kimodo": "LeftShin"
+  },
+  "foot_l": {
+   "kaykit": "foot.l",
+   "cmu": "LeftFoot",
+   "kimodo": "LeftFoot"
+  },
+  "ball_l": {
+   "kaykit": "toes.l",
+   "cmu": "LeftToeBase",
+   "kimodo": "LeftToeBase"
+  },
+  "clavicle_r": {
+   "kaykit": null,
+   "cmu": "RightShoulder",
+   "kimodo": "RightShoulder"
+  },
+  "upperarm_r": {
+   "kaykit": "upperarm.r",
+   "cmu": "RightArm",
+   "kimodo": "RightArm"
+  },
+  "lowerarm_r": {
+   "kaykit": "lowerarm.r",
+   "cmu": "RightForeArm",
+   "kimodo": "RightForeArm"
+  },
+  "hand_r": {
+   "kaykit": "wrist.r",
+   "cmu": "RightHand",
+   "kimodo": "RightHand"
+  },
+  "thigh_r": {
+   "kaykit": "upperleg.r",
+   "cmu": "RightUpLeg",
+   "kimodo": "RightLeg"
+  },
+  "calf_r": {
+   "kaykit": "lowerleg.r",
+   "cmu": "RightLeg",
+   "kimodo": "RightShin"
+  },
+  "foot_r": {
+   "kaykit": "foot.r",
+   "cmu": "RightFoot",
+   "kimodo": "RightFoot"
+  },
+  "ball_r": {
+   "kaykit": "toes.r",
+   "cmu": "RightToeBase",
+   "kimodo": "RightToeBase"
+  }
+ }
+}

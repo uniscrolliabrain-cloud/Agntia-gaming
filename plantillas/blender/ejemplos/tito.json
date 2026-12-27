@@ -1,0 +1,10 @@
+{
+  "nombre": "tito",
+  "alto": 1.75,
+  "pelo": "rizado",
+  "barba": "corta",
+  "arriba": "sudadera",
+  "abajo": "largo",
+  "extras": ["gafas"],
+  "colores": {"piel": "#D99A6C", "pelo": "#2F221C", "ropa1": "#2A9D8F", "ropa2": "#F4F1EA", "acento": "#F4A261", "pantalon": "#334155"}
+}

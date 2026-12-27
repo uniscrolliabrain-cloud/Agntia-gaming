@@ -1,0 +1,11 @@
+{
+  "nombre": "bruno",
+  "alto": 1.85,
+  "ancho": 1.12,
+  "pelo": "melena",
+  "barba": "larga",
+  "arriba": "manga-larga",
+  "abajo": "largo",
+  "extras": ["corbata", "gorro"],
+  "colores": {"piel": "#F0C3A2", "pelo": "#A65E2E", "ropa1": "#5B6C8F", "acento": "#7B2D26"}
+}
