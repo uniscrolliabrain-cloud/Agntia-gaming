@@ -1,0 +1,813 @@
+{
+  "estamos": "El estudio está organizado. En el juego no ha cambiado nada: siguen los muñecos de antes.",
+  "vamos": "Un mundo donde tú y tu familia montáis en skate, cocináis, buceáis y rodáis películas, con piezas que fabrica el estudio y tú apruebas.",
+  "fechas": "Las fechas son una propuesta mía para tener un orden. Se mueven cuando tú digas; lo que manda es la puerta de cada fase.",
+  "fases": [
+    {
+      "id": "0",
+      "nombre": "Orden y control",
+      "cuando": "27–28 dic",
+      "objetivo": "Saber qué hay, dónde está, quién lo usa y qué toca.",
+      "puerta": "Alfonso abre el panel y encuentra cualquier cosa sin preguntar.",
+      "world": "",
+      "pasos": [
+        {
+          "id": "0.1",
+          "que": "Montar el repo: departamentos, puestos, líneas y plantillas",
+          "donde": "agntia-gaming",
+          "hace": "Claude, en este chat",
+          "necesita": [],
+          "sale": "El repo entero",
+          "estado": "hecho",
+          "prueba": "Pruebas bien, 27 dic"
+        },
+        {
+          "id": "0.2",
+          "que": "Mediateca, inventario, recetas, equipo y plan",
+          "donde": "agntia-gaming",
+          "hace": "Claude, en este chat",
+          "necesita": [],
+          "sale": "Este plan y el panel",
+          "estado": "hecho",
+          "prueba": "./estudio revisar bien, 27 dic"
+        },
+        {
+          "id": "0.3",
+          "que": "Leer el plan y decir qué cambia",
+          "donde": "Panel, en el móvil",
+          "hace": "Alfonso",
+          "necesita": [
+            "0.2"
+          ],
+          "sale": "Tu vale o tus cambios",
+          "control": "El orden de las fases es el tuyo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "0.4",
+          "que": "Poner el repo en privado",
+          "donde": "GitHub, ajustes del repo",
+          "hace": "Alfonso",
+          "necesita": [],
+          "sale": "Candado en el repo",
+          "control": "Sin sesión no se ve",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "nombre": "La cocina en el servidor",
+      "cuando": "28 dic – 3 ene",
+      "objetivo": "Herramientas puestas, despensa llena y el juego medido en tu móvil.",
+      "puerta": "Todo lo automático instalado, lo manual en su sitio y una medida real de fluidez.",
+      "world": "P0.3",
+      "pasos": [
+        {
+          "id": "1.1",
+          "que": "Copia de seguridad antes de tocar nada",
+          "donde": "Servidor",
+          "hace": "Claude en el servidor",
+          "con": "world backup",
+          "necesita": [],
+          "sale": "Una copia nueva",
+          "control": "La copia abre",
+          "estado": "pendiente"
+        },
+        {
+          "id": "1.2",
+          "que": "Bajar el repo al servidor y crear las carpetas",
+          "donde": "Servidor",
+          "hace": "Claude en el servidor",
+          "con": "./estudio montar base",
+          "necesita": [
+            "1.1"
+          ],
+          "sale": "Las carpetas del estudio",
+          "control": "Dice TODO BIEN",
+          "estado": "pendiente"
+        },
+        {
+          "id": "1.3",
+          "que": "Instalar movimientos, bocas y efectos de sonido",
+          "donde": "Servidor",
+          "hace": "Claude en el servidor",
+          "con": "./estudio montar movimientos · bocas · efectos-ia",
+          "necesita": [
+            "1.2"
+          ],
+          "sale": "CMU, HeadAudio, Rhubarb y Stable Audio",
+          "control": "Cada uno pasa su prueba de descargas.json",
+          "estado": "pendiente"
+        },
+        {
+          "id": "1.4",
+          "que": "Bajar animales y texturas nuevas",
+          "donde": "Servidor y agntia-world",
+          "hace": "Archivero",
+          "con": "receta traer-pack",
+          "necesita": [
+            "1.2"
+          ],
+          "sale": "Piezas nuevas en la mediateca",
+          "control": "Salen al buscar, con foto y licencia",
+          "revisa": "Revisor, otro modelo",
+          "estado": "pendiente"
+        },
+        {
+          "id": "1.5",
+          "que": "Bajar lo que pide un botón",
+          "donde": "Tu móvil y el servidor",
+          "hace": "Alfonso y el archivero",
+          "con": "05-subir-fotos",
+          "necesita": [
+            "1.2"
+          ],
+          "sale": "KayKit, Sonniss y Quaternius Casa",
+          "control": "Están en estudio/entrada",
+          "estado": "pendiente"
+        },
+        {
+          "id": "1.6",
+          "que": "Probar Kimodo con skate, bici y cocinar",
+          "donde": "Servidor",
+          "hace": "Animador",
+          "con": "./estudio montar kimodo",
+          "necesita": [
+            "1.3"
+          ],
+          "sale": "Tres vídeos y un sí o un no",
+          "control": "¿Se entiende el gesto? Si no, plan B: a mano",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "1.7",
+          "que": "Medir el juego en tu móvil, tal como está",
+          "donde": "Tu móvil",
+          "hace": "Alfonso",
+          "con": "Lista del archivo 1-probar-mandos",
+          "necesita": [],
+          "sale": "Imágenes por segundo, calor y fallos",
+          "control": "30 minutos jugando",
+          "estado": "pendiente"
+        },
+        {
+          "id": "1.8",
+          "que": "Probar la sala con dos móviles",
+          "donde": "Dos móviles",
+          "hace": "Alfonso y la familia",
+          "necesita": [
+            "1.7"
+          ],
+          "sale": "Qué va y qué no",
+          "control": "Veros, hablar y construir a la vez",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "nombre": "El primer muñeco dentro",
+      "cuando": "4–10 ene",
+      "objetivo": "Ver el estilo nuevo en tu móvil y decidirlo.",
+      "puerta": "Tu muñeco anda por el lago en tu móvil y te gusta.",
+      "world": "",
+      "pasos": [
+        {
+          "id": "2.1",
+          "que": "Meter a Tito y a Lola en el juego, andando",
+          "donde": "agente, rama nueva",
+          "hace": "Programador de juego",
+          "con": "sop llevar-al-juego",
+          "necesita": [],
+          "sale": "Rama, capturas y PR a antesala",
+          "control": "Los dos andan y el juego no va peor que en 1.7",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "2.2",
+          "que": "Verlos en tu móvil y decir qué cambia del estilo",
+          "donde": "Tu móvil",
+          "hace": "Alfonso",
+          "necesita": [
+            "2.1"
+          ],
+          "sale": "Vale al estilo o cambios",
+          "control": "Proporción, cara y tamaño",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "2.3",
+          "que": "Guía de estilo de una página",
+          "donde": "agntia-gaming",
+          "hace": "Director de arte",
+          "necesita": [
+            "2.2"
+          ],
+          "sale": "Colores, formas, sí y no",
+          "control": "La entiende un agente nuevo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "2.4",
+          "que": "Sacar tu hoja de modelo y subirla",
+          "donde": "Tu móvil",
+          "hace": "Alfonso",
+          "con": "01-hoja-de-modelo",
+          "necesita": [],
+          "sale": "Fotos por los cuatro lados, en el servidor",
+          "control": "Las cuatro vistas son el mismo muñeco",
+          "estado": "pendiente"
+        },
+        {
+          "id": "2.5",
+          "que": "Hacer tu muñeco, con concurso de modelos",
+          "donde": "Servidor",
+          "hace": "Modelador",
+          "con": "receta muneco-persona",
+          "necesita": [
+            "1.2",
+            "2.3",
+            "2.4"
+          ],
+          "sale": "Tu muñeco y su hoja de fotos",
+          "control": "Se te reconoce",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "2.6",
+          "que": "Meter el tuyo en el juego",
+          "donde": "agente",
+          "hace": "Programador de juego",
+          "necesita": [
+            "2.5"
+          ],
+          "sale": "PR a antesala",
+          "control": "Lo ves en tu móvil",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "nombre": "Que se muevan",
+      "cuando": "11–17 ene",
+      "objetivo": "Andar, correr, saltar, nadar y bailar con gracia.",
+      "puerta": "Moverse por el prado ya divierte.",
+      "world": "",
+      "pasos": [
+        {
+          "id": "3.1",
+          "que": "Elegir los movimientos que valen",
+          "donde": "Servidor",
+          "hace": "Animador",
+          "con": "04-probar-movimientos",
+          "necesita": [
+            "1.3",
+            "1.5"
+          ],
+          "sale": "Lista con sí, recortar o no",
+          "control": "Tiras de fotos miradas",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "3.2",
+          "que": "Motor de movimientos en el juego, con mezcla suave",
+          "donde": "agente",
+          "hace": "Programador de juego",
+          "necesita": [
+            "2.1",
+            "3.1"
+          ],
+          "sale": "PR a antesala",
+          "control": "De andar a correr sin salto",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "3.3",
+          "que": "Nadar tumbado, trepar y caer",
+          "donde": "agente",
+          "hace": "Animador",
+          "con": "receta movimiento-hecho",
+          "necesita": [
+            "3.2"
+          ],
+          "sale": "Movimientos en su sitio",
+          "control": "El pie no patina",
+          "revisa": "Revisor, otro modelo",
+          "estado": "pendiente"
+        },
+        {
+          "id": "3.4",
+          "que": "Pestaña Movimientos y Bailes en Personajes",
+          "donde": "agente",
+          "hace": "Programador de juego",
+          "necesita": [
+            "3.2"
+          ],
+          "sale": "Elegir cómo andas y bailas",
+          "control": "Se cambia y se guarda",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "nombre": "Toda la gente",
+      "cuando": "18–24 ene",
+      "objetivo": "Que no quede ningún muñeco fino.",
+      "puerta": "El campus lleno de gente nueva y tu móvil sigue fluido.",
+      "world": "",
+      "pasos": [
+        {
+          "id": "4.1",
+          "que": "Los muñecos de la familia",
+          "donde": "Servidor",
+          "hace": "Modelador",
+          "con": "receta muneco-persona",
+          "necesita": [
+            "2.6"
+          ],
+          "sale": "Sus muñecos",
+          "control": "Se les reconoce",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "4.2",
+          "que": "Luna, Nico, Vera y Elia",
+          "donde": "Servidor",
+          "hace": "Modelador",
+          "con": "receta vecino-rapido",
+          "necesita": [
+            "2.3"
+          ],
+          "sale": "Cuatro muñecos",
+          "control": "Respetan lo que escribió cada uno de sí mismo",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "4.3",
+          "que": "Los vecinos, cambiando solo la ficha",
+          "donde": "Servidor",
+          "hace": "Modelador",
+          "con": "receta vecino-rapido",
+          "necesita": [
+            "4.2"
+          ],
+          "sale": "Todos los vecinos",
+          "control": "Se distinguen a diez metros",
+          "revisa": "Revisor, otro modelo",
+          "estado": "pendiente"
+        },
+        {
+          "id": "4.4",
+          "que": "Ampliar el armario",
+          "donde": "Servidor",
+          "hace": "Modelador de pelo y ropa",
+          "con": "03-pieza-nueva",
+          "necesita": [
+            "2.3"
+          ],
+          "sale": "Pelo, ropa y zapatos nuevos",
+          "control": "Encajan en alto y bajo",
+          "revisa": "Revisor, otro modelo",
+          "estado": "pendiente"
+        },
+        {
+          "id": "4.5",
+          "que": "Cambiarlos todos en el juego y medir",
+          "donde": "agente",
+          "hace": "Programador de juego",
+          "necesita": [
+            "4.1",
+            "4.3",
+            "3.2"
+          ],
+          "sale": "PR a antesala",
+          "control": "Igual o mejor que en 1.7",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "nombre": "Ruedas",
+      "cuando": "25–31 ene",
+      "objetivo": "Skate, patinete, bici, moto y quad.",
+      "puerta": "Vas del campus al lago en skate y quieres repetir.",
+      "world": "",
+      "pasos": [
+        {
+          "id": "5.1",
+          "que": "Skate entero: el sistema que usan todos",
+          "donde": "agente y servidor",
+          "hace": "Animador de vehículos y programador",
+          "con": "receta skate",
+          "necesita": [
+            "3.2",
+            "1.6"
+          ],
+          "sale": "Skate jugable",
+          "control": "Subir, empujar, girar, saltar y bajar",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "5.2",
+          "que": "Bici y patinete",
+          "donde": "agente y servidor",
+          "hace": "Animador de vehículos",
+          "con": "receta bici-patinete",
+          "necesita": [
+            "5.1"
+          ],
+          "sale": "Los dos jugables",
+          "control": "Los pies siguen a los pedales",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "5.3",
+          "que": "Moto y quad",
+          "donde": "agente y servidor",
+          "hace": "Animador de vehículos",
+          "con": "receta moto-quad",
+          "necesita": [
+            "5.1"
+          ],
+          "sale": "Los dos jugables, para dos",
+          "control": "Nadie atraviesa a nadie",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "5.4",
+          "que": "Parque de skate",
+          "donde": "Mundo de prueba",
+          "hace": "Constructor",
+          "necesita": [
+            "5.1"
+          ],
+          "sale": "Rampas en el campus",
+          "control": "La familia lo usa sola",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "nombre": "Casa",
+      "cuando": "1–7 feb",
+      "objetivo": "Tareas que tú y los vecinos sabéis hacer.",
+      "puerta": "Pones una lavadora, tiendes y un vecino hace lo mismo en su casa.",
+      "world": "P1.3",
+      "pasos": [
+        {
+          "id": "6.1",
+          "que": "Manos que agarran",
+          "donde": "Servidor",
+          "hace": "Esqueletos",
+          "necesita": [
+            "4.5"
+          ],
+          "sale": "Mano abierta y cerrada",
+          "control": "Coge una cuchara sin atravesarla",
+          "revisa": "Revisor, otro modelo",
+          "estado": "pendiente"
+        },
+        {
+          "id": "6.2",
+          "que": "La colada",
+          "donde": "agente y servidor",
+          "hace": "Animador de casa y programador",
+          "con": "receta colada",
+          "necesita": [
+            "6.1"
+          ],
+          "sale": "Lavar y tender",
+          "control": "Se puede dejar a medias",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "6.3",
+          "que": "Un plato de cocina",
+          "donde": "agente y servidor",
+          "hace": "Animador de casa y programador",
+          "con": "receta cocinar",
+          "necesita": [
+            "6.2"
+          ],
+          "sale": "Cocinar uno entero",
+          "control": "El plato se puede dar a otro",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "6.4",
+          "que": "Los vecinos usan lo mismo",
+          "donde": "agente",
+          "hace": "Programador de juego",
+          "necesita": [
+            "6.3"
+          ],
+          "sale": "Vecinos con tareas",
+          "control": "Coincide con la semana que escribieron",
+          "revisa": "Revisor, otro modelo",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "nombre": "Bajo el agua",
+      "cuando": "8–14 feb",
+      "objetivo": "Bucear en el lago.",
+      "puerta": "Alguien encuentra el cofre sin que le expliquen nada.",
+      "world": "",
+      "pasos": [
+        {
+          "id": "7.1",
+          "que": "Peces, algas y cofre",
+          "donde": "Tu móvil y el servidor",
+          "hace": "Alfonso y el archivero",
+          "con": "receta traer-pack",
+          "necesita": [
+            "1.5"
+          ],
+          "sale": "Vida para el fondo",
+          "control": "Ligera y con licencia",
+          "estado": "pendiente"
+        },
+        {
+          "id": "7.2",
+          "que": "Bajar, avanzar y subir, con equipo",
+          "donde": "agente y servidor",
+          "hace": "Animador y programador",
+          "con": "receta bucear",
+          "necesita": [
+            "3.3"
+          ],
+          "sale": "Bucear",
+          "control": "El aire no asusta",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "7.3",
+          "que": "Luz, burbujas y salpicaduras",
+          "donde": "agente",
+          "hace": "Especialista en PlayCanvas",
+          "necesita": [
+            "7.2"
+          ],
+          "sale": "Efectos",
+          "control": "No baja la fluidez",
+          "revisa": "Revisor, otro modelo",
+          "estado": "pendiente"
+        },
+        {
+          "id": "7.4",
+          "que": "El fondo con un camino y un tesoro",
+          "donde": "agente",
+          "hace": "Modelador de lugares",
+          "necesita": [
+            "7.1",
+            "7.3"
+          ],
+          "sale": "Un sitio que recorrer",
+          "control": "La familia lo encuentra",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "nombre": "Que suene y hable",
+      "cuando": "15–21 feb",
+      "objetivo": "Sonido, música, voces y bocas.",
+      "puerta": "Con los ojos cerrados sabes dónde estás; con el sonido quitado se ve quién habla.",
+      "world": "",
+      "pasos": [
+        {
+          "id": "8.1",
+          "que": "Efectos: motores, ruedas, agua y casa",
+          "donde": "Servidor",
+          "hace": "Sonidista",
+          "con": "receta efecto",
+          "necesita": [
+            "1.5"
+          ],
+          "sale": "Sonidos con ficha",
+          "control": "Bien en el altavoz del móvil",
+          "revisa": "Revisor, otro modelo",
+          "estado": "pendiente"
+        },
+        {
+          "id": "8.2",
+          "que": "Ambientes por lugar",
+          "donde": "agente",
+          "hace": "Sonidista",
+          "con": "receta ambiente",
+          "necesita": [
+            "8.1"
+          ],
+          "sale": "Cinco ambientes",
+          "control": "No tapan las voces",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "8.3",
+          "que": "Voces y bocas en el juego",
+          "donde": "agente",
+          "hace": "Director de voces y programador",
+          "con": "receta voz-y-boca",
+          "necesita": [
+            "4.5",
+            "1.3"
+          ],
+          "sale": "Personajes que hablan",
+          "control": "Se nota en español",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "8.4",
+          "que": "Música, con tu guitarra",
+          "donde": "Tu casa y el servidor",
+          "hace": "Alfonso y el compositor",
+          "con": "receta cancion",
+          "necesita": [],
+          "sale": "Una pista por lugar",
+          "control": "Media hora sin cansar",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "nombre": "La primera película",
+      "cuando": "22–28 feb",
+      "objetivo": "Un corto de un minuto con toda la cadena.",
+      "puerta": "Alguien de fuera lo ve y lo cuenta bien.",
+      "world": "P3.1",
+      "pasos": [
+        {
+          "id": "9.1",
+          "que": "Guion y planos",
+          "donde": "agntia-gaming",
+          "hace": "Guionista de cine y realizador",
+          "con": "receta corto",
+          "necesita": [
+            "3.4"
+          ],
+          "sale": "Guion y plan",
+          "control": "Solo cosas que el juego ya hace",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "9.2",
+          "que": "Rodar",
+          "donde": "Rodaje, en el juego",
+          "hace": "Realizador",
+          "necesita": [
+            "9.1",
+            "8.3"
+          ],
+          "sale": "Tomas buenas",
+          "control": "Apuntadas en la mediateca",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "9.3",
+          "que": "Montar, sonido y títulos",
+          "donde": "Agntia Code > Vídeo",
+          "hace": "Montador y acabado",
+          "necesita": [
+            "9.2"
+          ],
+          "sale": "El corto",
+          "control": "En horizontal y en vertical",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "9.4",
+          "que": "Una misión nueva para la familia",
+          "donde": "agente",
+          "hace": "Diseñador de misiones",
+          "con": "receta mision",
+          "necesita": [
+            "5.4"
+          ],
+          "sale": "Misión jugable",
+          "control": "La acaban sin ayuda",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "nombre": "La fábrica sola",
+      "cuando": "1–14 mar",
+      "objetivo": "Pedírselo a Gonzo y que te llegue la foto.",
+      "puerta": "Pides un vecino por el chat, das un vale y aparece en el mundo.",
+      "world": "P1.1",
+      "pasos": [
+        {
+          "id": "10.1",
+          "que": "Agntia Code abre pedidos y enseña fotos",
+          "donde": "agente",
+          "hace": "Programador de juego",
+          "necesita": [
+            "4.5"
+          ],
+          "sale": "El pedido dentro del chat",
+          "control": "Se ve en el móvil",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "10.2",
+          "que": "Gonzo de productor",
+          "donde": "agente",
+          "hace": "Programador de juego",
+          "con": "06-gonzo",
+          "necesita": [
+            "10.1"
+          ],
+          "sale": "Gonzo abre, reparte y enseña",
+          "control": "No da vales por ti",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "10.3",
+          "que": "Unir los catálogos de agntia-world y la mediateca",
+          "donde": "agntia-world y agntia-gaming",
+          "hace": "Archivero",
+          "necesita": [
+            "1.4"
+          ],
+          "sale": "Una sola lista",
+          "control": "El comando world sigue igual",
+          "revisa": "Revisor, otro modelo",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        },
+        {
+          "id": "10.4",
+          "que": "Decidir qué va después",
+          "donde": "Panel",
+          "hace": "Alfonso",
+          "necesita": [
+            "9.3"
+          ],
+          "sale": "El plan siguiente",
+          "control": "Se mira el futuro de agntia-world",
+          "aprueba": "Alfonso",
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ]
+}

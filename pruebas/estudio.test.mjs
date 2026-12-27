@@ -51,7 +51,19 @@ test('buscar encuentra en español', () => { for (const [q, r] of [['lavadora', 
 test('no deja pasar claves, fotos ni licencias que no valen', () => {
   execFileSync('git', ['init', '-q', T]); bien('revisar');
   writeFileSync(join(T, 'cara.jpg'), 'x'); writeFileSync(join(T, 'nota.md'), `gh${'p_'}${'a'.repeat(36)}`); const t = mal('revisar'); assert.match(t, /cara\.jpg/); assert.match(t, /clave/); rmSync(join(T, 'cara.jpg')); rmSync(join(T, 'nota.md'));
-  const f = join(T, 'biblioteca/fuentes.json'); const antes = readFileSync(f, 'utf8'); writeFileSync(f, antes.replace('"comercial": "no", "estado": "no-usar"', '"comercial": "no", "estado": "listo"')); assert.match(mal('revisar'), /no deja vender/); writeFileSync(f, antes);
+  const f = join(T, 'mediateca/fuentes.json'); const antes = readFileSync(f, 'utf8'); writeFileSync(f, antes.replace('"comercial": "no", "estado": "no-usar"', '"comercial": "no", "estado": "listo"')); assert.match(mal('revisar'), /no deja vender/); writeFileSync(f, antes);
+});
+
+test('el plan se cierra con prueba, con sus palabras y en orden', () => {
+  assert.match(bien('plan'), /Te toca a ti/); assert.match(mal('plan', 'hecho', '1.2', '--prueba', 'x'), /espera a: 1\.1/); assert.match(mal('plan', 'hecho', '1.1'), /comprobado/); assert.match(mal('plan', 'hecho', '0.3', '--prueba', 'leído'), /aprueba Alfonso/);
+  bien('plan', 'hecho', '1.1', '--prueba', 'la copia abre'); assert.match(bien('plan'), /1\.2/); bien('revisar');
+});
+test('un script sin dueño o una hoja tocada a mano no pasan', () => {
+  writeFileSync(join(T, 'herramientas/suelto.mjs'), '//'); assert.match(mal('revisar'), /suelto\.mjs: no está en equipo/); rmSync(join(T, 'herramientas/suelto.mjs'));
+  const f = join(T, 'planes/PLAN.md'); writeFileSync(f, `${readFileSync(f, 'utf8')}x`); assert.match(mal('revisar'), /PLAN\.md: no está al día/); bien('escribir'); bien('revisar');
+});
+test('lo que se baja se tacha, y el panel sale entero', () => {
+  mal('bajado', 'cmu'); bien('bajado', 'cmu', '--prueba', '2548 archivos'); assert.match(bien('receta', 'movimiento-hecho'), /Grabaciones reales — hay/); const p = join(T, 'salida'); bien('panel', p); for (const n of ['control', 'piezas', 'movimientos']) assert.ok(JSON.parse(readFileSync(join(p, `${n}.json`), 'utf8')));
 });
 
 const glb = (o) => { let j = JSON.stringify(o); j += ' '.repeat((4 - (Buffer.byteLength(j) % 4)) % 4); const b = Buffer.alloc(20); b.write('glTF', 0); b.writeUInt32LE(2, 4); b.writeUInt32LE(20 + j.length, 8); b.writeUInt32LE(j.length, 12); b.write('JSON', 16); return Buffer.concat([b, Buffer.from(j)]); };

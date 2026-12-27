@@ -4,6 +4,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { cpSync, existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { crear } from './herramientas/control.mjs';
 
 const RAIZ = process.env.ESTUDIO_RAIZ ?? dirname(fileURLToPath(import.meta.url));
 const en = (...p) => join(RAIZ, ...p);
@@ -93,7 +94,23 @@ Al terminar:
 const opcion = (a, n) => { const i = a.indexOf(n); return i < 0 ? undefined : a[i + 1]; };
 const libres = (a) => a.filter((t, i) => !t.startsWith('--') && !(a[i - 1] ?? '').startsWith('--'));
 
+const C = crear(RAIZ);
+const cierra = (error, bien) => (error ? fuera(error) : di(bien));
 const ORDENES = {
+  plan(a) {
+    const [orden, id] = libres(a); if (orden === 'hecho') return cierra(C.pasoHecho(id, opcion(a, '--prueba'), opcion(a, '--dicho')), `Paso ${id} hecho. Sube el cambio.`); if (orden === 'empezar') return cierra(C.empezar(id), `Paso ${id} en marcha.`);
+    const { plan } = C.D(); const t = C.pasos(plan); if (orden) { const p = t.find((x) => x.id === orden); if (!p) fuera(`No existe el paso ${orden}`); return di(`${p.id} · ${p.que}\n${Object.entries({ Fase: p.fase.nombre, Dónde: p.donde, 'Lo hace': p.hace, 'Lo revisa': p.revisa, 'Da el vale': p.aprueba, 'Con qué': p.con, Antes: p.necesita.join(', '), Sale: p.sale, 'Se comprueba': p.control, Está: C.como(p, t) }).filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`).join('\n')}`); }
+    di(`Dónde estamos: ${plan.estamos}\n`); const ya = C.toca(plan); const linea = (p) => di(`  ${p.id.padEnd(5)} ${p.que} · ${p.donde}${C.deAlfonso(p) ? '' : ` · ${p.hace}`}`);
+    di('Te toca a ti'); ya.filter(C.deAlfonso).forEach(linea); di('\nLes toca a los agentes'); ya.filter((p) => !C.deAlfonso(p)).forEach(linea); di('\nTodo: planes/PLAN.md · Un paso: ./estudio plan 1.3');
+  },
+  receta(a) { const q = plano(libres(a).join(' ')); const d = C.D(); const l = d.recetas.filter((x) => !q || plano(`${x.id} ${x.nombre} ${x.plato}`).includes(q)); if (l.length !== 1) { l.forEach((x) => di(`${C.lista(x, d) ? '✔' : '✘'} ${x.id.padEnd(20)} ${x.plato}`)); return di('\n✔ se puede cocinar ya   ✘ faltan ingredientes'); } const x = l[0]; di(`${x.nombre}\n${x.plato}\n\nIngredientes\n${x.ingredientes.map((i) => `  ${i.que} — ${C.ingrediente(i, d)}`).join('\n')}\n\nUtensilios: ${x.utensilios.join(', ') || 'ninguno'}\nEquipo: ${x.equipo.join(', ')}\n\n${x.pasos.map((t, i) => `${i + 1}. ${t}`).join('\n')}\n\nEn su punto: ${x.punto}\nSe quema si: ${x.se_quema}\n\nEmpezar: ./estudio pedido ${x.linea} "…"`); },
+  faltan(a) { const q = plano(libres(a).join(' ')); for (const x of C.D().faltan.filter((y) => y.estado !== 'hecho' && (!q || plano(`${y.que} ${y.clase} ${y.para}`).includes(q)))) di(`${x.paso.padEnd(5)} ${x.clase.padEnd(18)} ${x.que} · ${x.como}`); },
+  descargas() { for (const x of C.D().descargas) di(`${x.estado === 'hecho' ? '✔' : '○'} ${x.id.padEnd(20)} ${x.modo.padEnd(7)} ${(x.tamano ?? '').padEnd(18)} ${x.que}\n    ${x.como}`); },
+  bajado(a) { cierra(C.marcar('descargas', libres(a)[0], opcion(a, '--prueba')), 'Apuntado. Si eso cubre algo de lo que falta: ./estudio conseguido <nombre> --prueba "…"'); },
+  conseguido(a) { cierra(C.marcar('faltan', libres(a)[0], opcion(a, '--prueba')), 'Apuntado.'); },
+  utensilios(a) { const q = plano(libres(a).join(' ')); for (const x of C.D().utensilios.filter((y) => !q || plano(`${y.id} ${y.que} ${y.quien}`).includes(q))) di(`${x.id}\n  ${x.que}\n  Dónde: ${x.donde} · Quién: ${x.quien}${x.cuando ? `\n  Cuándo: ${x.cuando}` : ''}${x.como ? `\n  Cómo: ${x.como}` : ''}`); },
+  escribir() { C.escribir(); di('Hojas al día.'); },
+  panel(a) { const d = libres(a)[0] ?? join(taller(), 'panel'); C.panel(d); di(`Panel en ${d}`); },
   mapa() {
     const a = almacen(); const n = (f) => a.filter(f).length;
     di(`AGNTIA GAMING
@@ -102,9 +119,9 @@ Departamentos   ${leer('departamentos/departamentos.json').length}
 Puestos         ${n((x) => x.tipo === 'puesto')}  (${n((x) => x.tipo === 'puesto' && x.casa !== '49')} nuestros, ${n((x) => x.tipo === 'puesto' && x.casa === '49')} del estudio de 49) · despiertos ${n((x) => x.tipo === 'puesto' && despierto(x))}
 Skills          ${n((x) => x.tipo === 'skill')} (${n((x) => x.tipo === 'skill' && x.casa !== '49')} nuestras, ${n((x) => x.tipo === 'skill' && x.casa === '49')} del estudio de 49) · despiertas ${n((x) => x.tipo === 'skill' && despierto(x))}
 Líneas          ${lista('pipelines').filter((f) => f.endsWith('.json')).length}
-Piezas          ${leer('biblioteca/piezas.json').length} en el servidor, ${leer('biblioteca/propias.json').length} propias
-Movimientos     ${leer('biblioteca/movimientos.json').length}
-Fuentes         ${leer('biblioteca/fuentes.json').length}
+Piezas          ${leer('mediateca/piezas.json').length} en el servidor, ${leer('mediateca/propias.json').length} propias
+Movimientos     ${leer('mediateca/movimientos.json').length}
+Fuentes         ${leer('mediateca/fuentes.json').length}
 Pedidos         ${pedidos().length}`);
   },
   puestos: (a) => ver('puesto', a), skills: (a) => ver('skill', a),
@@ -171,15 +188,17 @@ Pedidos         ${pedidos().length}`);
     const q = libres(a).map(plano).map((w) => (w.length > 4 ? w.replace(/(es|s|ar|er|ir)$/, '') : w)); if (!q.length) fuera('./estudio buscar lavadora');
     const encaja = (...t) => { const h = ` ${plano(t.join(' ')).replace(/[^a-z0-9]+/g, ' ')}`; return q.every((w) => h.includes(` ${w.replace(/[^a-z0-9]+/g, ' ').trim()}`)); }; const todo = a.includes('--todo');
     const enseña = (titulo, l, f) => { if (!l.length) return 0; di(`\n${titulo} (${l.length})`); l.slice(0, todo ? 9999 : 12).forEach((x) => di(`  ${f(x)}`)); if (l.length > 12 && !todo) di('  … --todo para verlas todas'); return l.length; };
-    const n = enseña('Nuestras', leer('biblioteca/propias.json').filter((x) => encaja(x.id, x.nombre, x.que)), (x) => `${x.id} — ${x.nombre}`)
-      + enseña('Piezas en el servidor', leer('biblioteca/piezas.json').filter((x) => encaja(x.nombre, x.original, x.tipo)), (x) => `${x.id} — ${x.nombre}`)
-      + enseña('Movimientos', leer('biblioteca/movimientos.json').filter((x) => encaja(x.que, x.es, x.id)), (x) => `${x.id} — ${x.es || x.que}${x.es ? ` (${x.que})` : ''}${x.estado === 'por-bajar' ? ' · por bajar' : ''}${x.ojo ? ` · OJO: ${x.ojo}` : ''}`)
+    const n = enseña('Nuestras', leer('mediateca/propias.json').filter((x) => encaja(x.id, x.nombre, x.que)), (x) => `${x.id} — ${x.nombre}`)
+      + enseña('Piezas en el servidor', leer('mediateca/piezas.json').filter((x) => encaja(x.nombre, x.original, x.clase, x.familia)), (x) => `${x.id} — ${x.nombre}`)
+      + enseña('Movimientos', leer('mediateca/movimientos.json').filter((x) => encaja(x.que, x.es, x.id, x.familia)), (x) => `${x.id} — ${x.es || x.que}${x.es ? ` (${x.que})` : ''}${x.estado === 'por-bajar' ? ' · por bajar' : ''}${x.ojo ? ` · OJO: ${x.ojo}` : ''}`)
+      + enseña('Falta', leer('mediateca/faltan.json').filter((x) => x.estado !== 'hecho' && encaja(x.que, x.clase, x.para)), (x) => `${x.que} · ${x.como}, paso ${x.paso}`)
+      + enseña('Recetas', leer('recetas/recetas.json').filter((x) => encaja(x.nombre, x.plato)), (x) => `${x.id} — ${x.plato}`)
       + enseña('Plantillas que ya lo hacen', leer('plantillas/plantillas.json').filter((x) => encaja(x.que, x.id, ...x.hace)), (x) => `${x.id} — ${x.que}`)
-      + enseña('Fuentes', leer('biblioteca/fuentes.json').filter((x) => encaja(x.nombre, x.que, x.tipo)), (x) => `${x.id} [${x.estado}] — ${x.que}`)
+      + enseña('Fuentes', leer('mediateca/fuentes.json').filter((x) => encaja(x.nombre, x.que, x.tipo)), (x) => `${x.id} [${x.estado}] — ${x.que}`)
       + enseña('Puestos y skills', almacen().filter((x) => encaja(x.id, x.que)), (x) => `${x.id} (${x.tipo}, ${despierto(x) ? 'despierto' : 'dormido'})`);
     if (!n) di('No hay nada con eso. Prueba con otra palabra o en inglés.');
   },
-  fuentes(a) { const f = libres(a)[0]; for (const x of leer('biblioteca/fuentes.json').filter((y) => !f || y.estado === f || plano(y.tipo) === plano(f))) di(`${x.estado.padEnd(12)} ${x.id.padEnd(24)} ${x.que} · ${x.licencia}`); },
+  fuentes(a) { const f = libres(a)[0]; for (const x of leer('mediateca/fuentes.json').filter((y) => !f || y.estado === f || plano(y.tipo) === plano(f))) di(`${x.estado.padEnd(12)} ${x.id.padEnd(24)} ${x.que} · ${x.licencia}`); },
   montar(a) {
     const [id] = libres(a); const hay = lista('montaje/instalar').filter((n) => n.endsWith('.sh') && !n.startsWith('_')).map((n) => n.slice(0, -3));
     if (!id) { di('./estudio montar <cosa>\n'); for (const h of hay) di(`  ${h.padEnd(14)} ${(readFileSync(en('montaje/instalar', `${h}.sh`), 'utf8').match(/^# (.*)$/m) ?? [])[1]}`); return; }
@@ -226,9 +245,9 @@ function revisar() {
   for (const x of a.filter((y) => y.casa === '49' && y.tipo === 'puesto')) falta(reparto.includes(x.id), `${x.id}: no tiene departamento`);
   for (const d of deps) falta(existsSync(en('departamentos', `${d}.md`)), `falta la hoja del departamento ${d}`);
   for (const f of lista('pipelines').filter((n) => n.endsWith('.json'))) { const l = leer(`pipelines/${f}`); falta(`${l.id}.json` === f, `${f}: nombre`); falta(l.pasos.some((s) => s.vale), `${f}: nadie pide el vale`); l.pasos.forEach((s, i) => { falta(puestos.has(s.puesto), `${f} paso ${i + 1}: no existe el puesto ${s.puesto}`); falta(skills.has(s.skill), `${f} paso ${i + 1}: no existe la skill ${s.skill}`); }); }
-  const ids = new Set(); for (const x of leer('biblioteca/fuentes.json')) { falta(!ids.has(x.id), `fuente repetida: ${x.id}`); ids.add(x.id); for (const k of ['id', 'nombre', 'tipo', 'que', 'web', 'licencia', 'comercial', 'estado', 'mirado']) falta(x[k] !== undefined && x[k] !== '', `fuente ${x.id}: falta ${k}`); falta(['listo', 'por-bajar', 'a-mano', 'por-probar', 'dormido', 'no-usar'].includes(x.estado), `fuente ${x.id}: estado raro`); falta(x.comercial !== 'no' || x.estado === 'no-usar', `fuente ${x.id}: no deja vender y no está en «no-usar»`); }
-  for (const x of leer('biblioteca/propias.json')) for (const k of ['id', 'nombre', 'que', 'licencia', 'origen']) falta(x[k], `pieza propia ${x.id}: falta ${k}`);
-  for (const l of ['piezas', 'movimientos']) { const v = leer(`biblioteca/${l}.json`); falta(new Set(v.map((x) => x.id)).size === v.length, `${l}: números repetidos`); }
+  const ids = new Set(); for (const x of leer('mediateca/fuentes.json')) { falta(!ids.has(x.id), `fuente repetida: ${x.id}`); ids.add(x.id); for (const k of ['id', 'nombre', 'tipo', 'que', 'web', 'licencia', 'comercial', 'estado', 'mirado']) falta(x[k] !== undefined && x[k] !== '', `fuente ${x.id}: falta ${k}`); falta(['listo', 'por-bajar', 'a-mano', 'por-probar', 'dormido', 'no-usar'].includes(x.estado), `fuente ${x.id}: estado raro`); falta(x.comercial !== 'no' || x.estado === 'no-usar', `fuente ${x.id}: no deja vender y no está en «no-usar»`); }
+  for (const x of leer('mediateca/propias.json')) for (const k of ['id', 'nombre', 'que', 'licencia', 'origen']) falta(x[k], `pieza propia ${x.id}: falta ${k}`);
+  for (const l of ['piezas', 'movimientos']) { const v = leer(`mediateca/${l}.json`); falta(new Set(v.map((x) => x.id)).size === v.length, `${l}: números repetidos`); }
   for (const c of pedidos()) { const { p, linea } = abrir(c); falta(p.paso < linea.pasos.length, `${c}: paso imposible`); }
   // Nada pesado, ni claves, ni datos personales
   let archivos = []; try { archivos = execFileSync('git', ['-C', RAIZ, 'ls-files', '-co', '--exclude-standard'], { encoding: 'utf8' }).split('\n').filter(Boolean); } catch { /* sin git */ }
@@ -240,11 +259,20 @@ function revisar() {
     if (t < 1e6 && !f.startsWith('almacen/estudio-49/')) { const s = readFileSync(en(f), 'utf8'); if (/(gh[pousr]_[A-Za-z0-9]{30}|github_pat_\w{30}|sk-[A-Za-z0-9_-]{24}|hf_[A-Za-z0-9]{30}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY)/.test(s)) mal.push(`${f}: parece que lleva una clave`); if (/[\w.+-]+@(gmail|hotmail|outlook|yahoo|icloud)\.\w+/i.test(s)) mal.push(`${f}: lleva un correo personal`); }
     if (f.endsWith('.md') && !f.startsWith('almacen/estudio-49/') && !f.startsWith('.claude/')) for (const [, r] of readFileSync(en(f), 'utf8').matchAll(/\]\((?!https?:|#|mailto:)([^)\s]+)\)/g)) falta(existsSync(join(dirname(en(f)), r.split('#')[0])), `${f}: enlace roto a ${r}`);
   }
-  return mal;
+  return [...mal, ...C.revisar()];
 }
 
 const [orden, ...resto] = process.argv.slice(2); const alias = { ayuda: '', help: '', '-h': '', '--help': '' };
 if (!orden || orden in alias) di(`AGNTIA GAMING — el mando
+
+El control
+  ./estudio plan                              qué toca ahora, a ti y a los agentes
+  ./estudio plan 1.3                          un paso entero: dónde, quién y cómo se comprueba
+  ./estudio plan hecho 1.3 --prueba "…"       lo cierra (con --dicho si lleva tu vale)
+  ./estudio receta [nombre]                   cómo se cocina algo y si hay ingredientes
+  ./estudio faltan · descargas                qué falta y qué hay que bajar
+  ./estudio utensilios [palabra]              cada script y plantilla: quién, cuándo y cómo
+  ./estudio escribir · panel                  pone al día las hojas y la página
 
 Pedir y seguir
   ./estudio pedido <línea> "qué quieres"      abre un encargo y te da el primer texto para pegar

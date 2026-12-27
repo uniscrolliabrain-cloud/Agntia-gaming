@@ -20,7 +20,7 @@ Tu servidor tiene 12 GB de memoria: **Kimodo y un render grande no caben a la ve
 
 ## Lo que pide tarjeta gráfica
 
-TRELLIS.2 (24 GB), SkinTokens (14 GB) y FLUX.2 klein (13 GB) no caben en tu servidor. Están fichados y dormidos en `biblioteca/fuentes.json`. FLUX y SkinTokens pueden caber en Kaggle; TRELLIS.2 necesita alquilar una máquina un rato.
+TRELLIS.2 (24 GB), SkinTokens (14 GB) y FLUX.2 klein (13 GB) no caben en tu servidor. Están fichados y dormidos en `mediateca/fuentes.json`. FLUX y SkinTokens pueden caber en Kaggle; TRELLIS.2 necesita alquilar una máquina un rato.
 
 ## Blender
 

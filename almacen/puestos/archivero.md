@@ -11,7 +11,7 @@ Da de alta piezas, fichas y licencias.
 | | |
 |---|---|
 | **Recibe** | pieza aprobada |
-| **Puede tocar** | biblioteca/ y mediateca/ |
+| **Puede tocar** | mediateca/ y mediateca/ |
 | **Usa** | alta-de-pieza, comprobar-licencia |
 | **Entrega** | ficha completa y buscable |
 | **Nivel de modelo** | barato |

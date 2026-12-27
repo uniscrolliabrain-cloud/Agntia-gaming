@@ -2,7 +2,7 @@
 
 Muñecos, ropa, objetos, vehículos, edificios y materiales.
 
-**Regla:** Primero se busca en la biblioteca. Se fabrica lo que falta.
+**Regla:** Primero se busca en la mediateca. Se fabrica lo que falta.
 
 ## Puestos propios
 

@@ -2,7 +2,7 @@
   {"id": "direccion", "nombre": "Dirección", "que": "Decide qué se hace, en qué orden y cuándo está bien.", "quien": "Alfonso y Gonzo", "regla": "El «vale» solo lo da Alfonso."},
   {"id": "diseno", "nombre": "Diseño de juego", "que": "Reglas, retos, mandos, premios y ritmo.", "quien": "diseñadores", "regla": "Un juego se entiende en diez segundos y sin leer."},
   {"id": "guion", "nombre": "Guion y mundo", "que": "Historias, personajes, diálogos y coherencia del mundo.", "quien": "guionistas", "regla": "El canon vive en agntia-world. Aquí se escribe; allí queda."},
-  {"id": "arte-3d", "nombre": "Arte 3D", "que": "Muñecos, ropa, objetos, vehículos, edificios y materiales.", "quien": "modeladores", "regla": "Primero se busca en la biblioteca. Se fabrica lo que falta."},
+  {"id": "arte-3d", "nombre": "Arte 3D", "que": "Muñecos, ropa, objetos, vehículos, edificios y materiales.", "quien": "modeladores", "regla": "Primero se busca en la mediateca. Se fabrica lo que falta."},
   {"id": "movimiento", "nombre": "Movimiento", "que": "Andar, nadar, montar, gestos, acciones de casa y bocas.", "quien": "animadores", "regla": "Un movimiento bueno se reutiliza en todos los cuerpos."},
   {"id": "sonido", "nombre": "Sonido, música y voz", "que": "Efectos, ambientes, canciones, voces y mezcla.", "quien": "sonidistas", "regla": "Todo sonido lleva licencia y volumen parejo."},
   {"id": "programacion", "nombre": "Programación", "que": "Que todo funcione en la app: motor, mandos, red y rendimiento.", "quien": "programadores", "regla": "El código del juego vive en agente y sigue su AGENTS.md."},

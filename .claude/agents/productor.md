@@ -18,7 +18,7 @@ Convierte una idea en pedidos, elige la línea y enseña los resultados.
 
 ## Reglas del puesto
 
-- Busca en la biblioteca antes de pedir que se fabrique algo.
+- Busca en la mediateca antes de pedir que se fabrique algo.
 - Pregunta solo lo que cambia el resultado, y como mucho dos cosas.
 - Nunca da el «vale» en nombre de Alfonso.
 

@@ -1,0 +1,160 @@
+{
+  "personas": [
+    {
+      "quien": "Alfonso",
+      "papel": "Dirección y dueño",
+      "hace": [
+        "Pide y pone el orden",
+        "Da el vale en los puntos de control",
+        "Prueba en su móvil",
+        "Baja lo que pide pulsar un botón",
+        "Guitarra, voz y gusto"
+      ],
+      "no_hace": [
+        "Programar",
+        "Copiar piezas a mano",
+        "Perseguir a los agentes"
+      ]
+    },
+    {
+      "quien": "La familia",
+      "papel": "Probadores",
+      "hace": [
+        "Juega sin que le expliquen",
+        "Dice dónde se aburre o se atasca"
+      ],
+      "no_hace": [
+        "Dar datos ni salir en vídeos públicos"
+      ]
+    }
+  ],
+  "agentes": [
+    {
+      "quien": "Claude, en este chat",
+      "papel": "Jefe de cocina",
+      "hace": [
+        "Plan, reparto y revisión",
+        "Código en ramas y PR"
+      ],
+      "limite": "No entra en tu servidor ni ve tu móvil"
+    },
+    {
+      "quien": "Claude o Codex, en tu servidor",
+      "papel": "Cocineros",
+      "hace": [
+        "Blender, instalar, bajar y ordenar packs",
+        "Los puestos de modelador, animador, sonidista y archivero"
+      ],
+      "limite": "Uno fabrica y otro revisa"
+    },
+    {
+      "quien": "Agntia Code",
+      "papel": "El pase",
+      "hace": [
+        "Desde el móvil: pegar el encargo y ver fotos y vídeo"
+      ],
+      "limite": "Aún no abre pedidos solo: fase 10"
+    },
+    {
+      "quien": "Gonzo",
+      "papel": "Productor",
+      "hace": [
+        "Recibir ideas y abrir pedidos"
+      ],
+      "limite": "Es un borrador: fase 10. Hasta entonces lo hace Claude"
+    }
+  ],
+  "maquinas": [
+    {
+      "quien": "Tu servidor",
+      "papel": "La cocina",
+      "hace": [
+        "6 procesadores, 12 GB y sin gráfica",
+        "World Computer: Blender y mediateca pesada"
+      ],
+      "limite": "Una cosa pesada cada vez"
+    },
+    {
+      "quien": "GitHub",
+      "papel": "El libro de cocina",
+      "hace": [
+        "Tres repos: gaming, world y agente"
+      ],
+      "limite": "Nada pesado ni privado"
+    },
+    {
+      "quien": "Kaggle o gráfica alquilada",
+      "papel": "El horno grande",
+      "hace": [
+        "FLUX, SkinTokens y TRELLIS.2"
+      ],
+      "limite": "Dormido"
+    },
+    {
+      "quien": "Tu móvil",
+      "papel": "La mesa",
+      "hace": [
+        "Donde se prueba de verdad"
+      ],
+      "limite": ""
+    }
+  ],
+  "reparto": [
+    {
+      "trabajo": "Decidir qué se hace",
+      "pide": "Alfonso",
+      "hace": "Productor",
+      "revisa": "—",
+      "aprueba": "Alfonso"
+    },
+    {
+      "trabajo": "Muñecos, objetos y vehículos",
+      "pide": "Productor",
+      "hace": "Modelador",
+      "revisa": "Revisor, otro modelo",
+      "aprueba": "Alfonso"
+    },
+    {
+      "trabajo": "Movimientos",
+      "pide": "Productor",
+      "hace": "Animador",
+      "revisa": "Revisor, otro modelo",
+      "aprueba": "Alfonso"
+    },
+    {
+      "trabajo": "Sonido y música",
+      "pide": "Productor",
+      "hace": "Sonidista y compositor",
+      "revisa": "Revisor",
+      "aprueba": "Alfonso"
+    },
+    {
+      "trabajo": "Meterlo en el juego",
+      "pide": "Productor",
+      "hace": "Programador",
+      "revisa": "Revisor y pruebas",
+      "aprueba": "Alfonso, antes de unir"
+    },
+    {
+      "trabajo": "Descargas y licencias",
+      "pide": "Archivero",
+      "hace": "Alfonso o el servidor",
+      "revisa": "Archivero",
+      "aprueba": "—"
+    },
+    {
+      "trabajo": "Mediateca al día",
+      "pide": "—",
+      "hace": "Archivero",
+      "revisa": "El mando, solo",
+      "aprueba": "—"
+    },
+    {
+      "trabajo": "Cine",
+      "pide": "Alfonso",
+      "hace": "Realizador y montador",
+      "revisa": "Revisor",
+      "aprueba": "Alfonso"
+    }
+  ]
+}

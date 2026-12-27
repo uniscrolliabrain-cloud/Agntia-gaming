@@ -1,0 +1,7 @@
+[
+  {"id": "A", "nombre": "La ficha", "cuando": "Antes de fabricar", "mira": "Cuatro líneas: qué, para qué, qué se reutiliza y qué falta", "decide": "Alfonso", "si_no": "Se cambia la ficha. No se ha gastado nada"},
+  {"id": "B", "nombre": "La muestra", "cuando": "Con la primera foto", "mira": "La hoja de fotos al lado de la referencia", "decide": "Alfonso", "si_no": "Vuelve con una o dos cosas concretas"},
+  {"id": "C", "nombre": "La revisión", "cuando": "Con la pieza acabada", "mira": "Medidas, fotos y licencia", "decide": "Revisor, otro modelo, y el comprobador", "si_no": "Vuelve. A las cuatro vueltas se para solo"},
+  {"id": "D", "nombre": "En el juego", "cuando": "Antes de unir a antesala", "mira": "Capturas, pruebas y tu móvil", "decide": "Alfonso", "si_no": "No se une"},
+  {"id": "E", "nombre": "La puerta", "cuando": "Al acabar una fase", "mira": "La frase de la puerta, jugando", "decide": "Alfonso", "si_no": "No se empieza la siguiente; se arregla esta"}
+]

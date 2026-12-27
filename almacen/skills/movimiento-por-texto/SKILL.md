@@ -1,6 +1,6 @@
 ---
 name: movimiento-por-texto
-description: "Crear un movimiento escribiéndolo, cuando no existe en la biblioteca."
+description: "Crear un movimiento escribiéndolo, cuando no existe en la mediateca."
 ---
 
 # Movimiento por texto

@@ -27,6 +27,6 @@
 | Render de cine | Blender Cycles, por imágenes | Listo, lento |
 | Encargar trabajo | Agntia Code y este mando | Listo |
 
-Licencias y enlaces: [biblioteca/fuentes.json](biblioteca/fuentes.json), o `./estudio fuentes`.
+Licencias y enlaces: [mediateca/fuentes.json](mediateca/fuentes.json), o `./estudio fuentes`.
 
 **Qué modelo de IA:** fuerte y que vea imágenes para modelar y programar; medio para animar, escribir y revisar; barato para archivar y sonido. El que revisa nunca es el que hizo.

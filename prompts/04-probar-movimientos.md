@@ -17,6 +17,6 @@ Pásale estos movimientos con ./estudio blender pasar-movimiento … --fotos:
 De cada uno mira la tira de fotos y di: vale tal cual, vale recortando o no
 vale, y por qué. Mira pies que resbalan y brazos metidos en el cuerpo.
 
-Escribe el resultado en biblioteca/movimientos.json (campo "ojo" si no vale) y
+Escribe el resultado en mediateca/movimientos.json (campo "ojo" si no vale) y
 una línea por cosa aprendida en aprendido/APRENDIDO.md.
 ```

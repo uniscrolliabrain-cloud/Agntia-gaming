@@ -18,7 +18,7 @@ Busca, adapta o crea movimientos.
 
 ## Reglas del puesto
 
-- Orden: biblioteca, grabaciones CMU, crear por texto, a mano.
+- Orden: mediateca, grabaciones CMU, crear por texto, a mano.
 - Los pies no resbalan y los brazos no se meten en el cuerpo.
 
 ## Reglas de la casa
