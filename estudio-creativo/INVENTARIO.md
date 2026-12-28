@@ -34,7 +34,7 @@ Las pantallas cuelgan de `apps/web/src/workspaces/code-v1/`.
 | Obrero | `…/estudio/obrero.ts` | Pintar, montar vídeo y mezclar | Lo lanza la cola |
 | Fotos 3D | `…/estudio/taller/escena.py` | Foto con Blender | Lo lanza la cola |
 | Muñecos | `…/estudio/taller/muneco.py` y `casa.py` | Copia de nuestra plantilla | Al fabricar |
-| Voces y dibujo por IA | `apps/server/src/estudio-app.ts` | Lo que necesita llave, fuera del motor | Con el Estudio abierto |
+| Voces, dibujo y vídeo por IA | `apps/server/src/estudio-app.ts` | Lo que necesita llave, fuera del motor | Con el Estudio abierto |
 | Dibujo, sonido, web y guion | `packages/domain/src/estudio/` | Lo que ves es lo que sale | En el móvil y en el servidor |
 | Navegador aislado | `apps/worker/` | Chromium sin claves ni red interna | Navegador |
 

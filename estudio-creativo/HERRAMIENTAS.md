@@ -14,11 +14,11 @@ Qué funciona hoy, qué falta y qué va después. Probado el 27 de diciembre de 
 
 ## 2. Motion
 
-**Funciona:** Cuatro plantillas, textos que se arrastran, entradas, tiempos, foto, música y vídeo MP4.
+**Funciona:** Cuatro plantillas, textos que se arrastran, entradas, tiempos, foto, música y vídeo MP4. Crea clips con Grok o Muse y los lleva al editor.
 
 **Falta, por orden:**
 
-1. Mandar el vídeo al editor
+1. Mandar al editor el vídeo de la plantilla
 2. Más plantillas
 3. Vídeo de fondo
 
@@ -44,13 +44,12 @@ Qué funciona hoy, qué falta y qué va después. Probado el 27 de diciembre de 
 
 ## 5. Imagen
 
-**Funciona:** Capas de foto, texto y formas, giro, transparencia, recorte, orden, y salida en PNG y JPG.
+**Funciona:** Capas de foto, texto y formas, giro, transparencia, recorte, orden, y salida en PNG y JPG. Dibuja con IA: Flux, Muse, Nano Banana o GPT.
 
 **Falta, por orden:**
 
-1. Dibujo por IA: está puesto, falta elegir modelo
-2. Filtros
-3. Quitar el fondo
+1. Filtros
+2. Quitar el fondo
 
 ## 6. Música
 
@@ -74,13 +73,12 @@ Qué funciona hoy, qué falta y qué va después. Probado el 27 de diciembre de 
 
 ## 8. Guion
 
-**Funciona:** Saca los planos del texto, los ordena, pinta el storyboard, hace el vídeo y lo manda al editor.
+**Funciona:** Saca los planos del texto, los ordena, pinta el storyboard, hace el vídeo y lo manda al editor. Dibuja cada plano con IA.
 
 **Falta, por orden:**
 
-1. Dibujar cada plano con IA
-2. Leer los diálogos con nuestras voces
-3. Imprimir en PDF
+1. Leer los diálogos con nuestras voces
+2. Imprimir en PDF
 
 ## 9. Pizarra
 

@@ -44,7 +44,7 @@ Nada va a `main` ni se despliega sin el sí de Alfonso.
 3. Con su sí, se fusiona y se instala. Los pasos están en `docs/manual/ESTUDIO.md`, en el repo `agente`.
 4. Después, la primera mejora de cada lista de [HERRAMIENTAS](HERRAMIENTAS.md).
 
-**Lo necesita de Alfonso:** elegir si se paga el dibujo por IA. Está apagado.
+**Dibujo y vídeo por IA:** Alfonso los eligió el 28 de diciembre. Cuestan dinero: no se prueban sin que él lo pida.
 
 ## Las hojas
 
