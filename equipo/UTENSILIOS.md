@@ -435,4 +435,56 @@ El editor de vídeo de Agntia Code.
 - **Sale:** Un vídeo
 - **Probada:** Lo usas tú ya
 
+## Pantalla
+
+### estudio-creativo
+
+Doce herramientas que manejáis igual la persona y el chat.
+
+- **Dónde está:** `agente: apps/web/src/workspaces/code-v1/estudio/`
+- **Quién la usa:** todos
+- **Cuándo:** Para crear desde el móvil
+- **Cómo:** Agntia Code, botón +, Estudio
+- **Sale:** Archivos en la mediateca del Estudio
+- **Probada:** Sí, el 27-12-2026
+
+## Motor
+
+### estudio-motor
+
+Guarda proyectos, versiones, mediateca y cola, y tiene los mandos.
+
+- **Dónde está:** `agente: apps/server/src/code/estudio/`
+- **Quién la usa:** todos
+- **Cuándo:** Solo, al usar el Estudio
+- **Cómo:** ESTUDIO_ENABLED=1 en el puente de Agntia Code
+- **Sale:** Proyectos y archivos
+- **Probada:** Sí, el 27-12-2026
+
+## Script
+
+### estudio-obrero
+
+Pinta imágenes, vídeos y sonido fuera del motor.
+
+- **Dónde está:** `agente: apps/server/src/code/estudio/obrero.ts`
+- **Quién la usa:** todos
+- **Cuándo:** Al exportar
+- **Cómo:** Lo lanza la cola
+- **Sale:** PNG, JPG, MP4, WAV o MP3
+- **Probada:** Sí, el 27-12-2026
+
+## Script de Blender
+
+### estudio-escena
+
+Hace la foto de una escena con Blender.
+
+- **Dónde está:** `agente: apps/server/src/code/estudio/taller/escena.py`
+- **Quién la usa:** modelador
+- **Cuándo:** Al tocar Foto con Blender
+- **Cómo:** Lo lanza la cola
+- **Sale:** PNG
+- **Probada:** Sí, el 27-12-2026
+
 <!-- Esta hoja la escribe «./estudio escribir». Cambia el .json, no esto. -->
